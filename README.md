@@ -1,0 +1,1 @@
+# shidoapp-onomatope-ver.2
